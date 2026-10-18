@@ -6,7 +6,7 @@
 
 **Paris.** I design and build websites on my own, from the first sketch to the database.
 
-[sixfingers.vercel.app](https://sixfingers.vercel.app) · [the open shelf](https://github.com/TristanUlrich/sixfingers-sources) · tristanulrichlobey@gmail.com
+[sixfingers.art](https://sixfingers.art) · [the open shelf](https://github.com/TristanUlrich/sixfingers-sources) · tristanulrichlobey@gmail.com
 
 </div>
 
@@ -63,6 +63,6 @@ I write the rules before the features, and I keep them.
 
 <div align="center">
 
-[sixfingers.vercel.app](https://sixfingers.vercel.app)
+[sixfingers.art](https://sixfingers.art)
 
 </div>
