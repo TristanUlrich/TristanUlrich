@@ -1,48 +1,62 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Tristan Ulrich. I build the product, not just the plan." src="assets/banner-light.svg" width="100%">
-  </picture>
-</p>
+# Tristan Ulrich
 
-<p align="center">
-  <a href="https://linkedin.com/in/tristan-ulrich">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://sixfingers.art">sixfingers.art</a>
-  &nbsp;·&nbsp;
-  Paris
-</p>
+**Business student in Paris. I build the products people with my background usually only write briefs for.**
+
+[LinkedIn](https://linkedin.com/in/tristan-ulrich) · [sixfingers.art](https://sixfingers.art) · ISG Paris
 
 ---
 
-I'm a business student at ISG in Paris, and I build the products most people with that background only write briefs for. I take an idea the whole way: the concept and who it is for, the interface, the code underneath, the database, and the operations that keep it alive once it is real. The business training is the point and not a footnote, so I spend as much time on why something deserves to exist as on how it is wired together. Most of my work lands where a commercial decision has to turn into working software: e-commerce, applied AI, and products of my own.
+I study business at ISG, but the part of me that matters on this page is the one that builds. Most people with my training stop at the plan: the deck, the market slide, the "someone should make this". I make it. I take an idea the whole way down: who it is for, what it should refuse to do, the interface, the code underneath, the database, and the unglamorous operations that keep it running once real people use it.
+
+What business school is genuinely good for is the question everyone skips: is this worth building, and for whom? I spend real time there before anything gets built. Then I go all the way to the end. Most of my work sits at the seam where a commercial decision has to become working software, and that is where I am happiest: e-commerce, applied AI, and a few products that are entirely my own.
 
 ## Selected work
 
-**[SIXFINGERS](https://sixfingers.art)** is the one you can go and use right now. It is a free image generator dressed as an old laundromat: write a prompt, pick a washing machine, and six pictures come back from a volunteer-run network of graphics cards. Under the costume it is a single-page site with no framework and no build step, a photographic room drawn as one WebGL texture, a pixel typeface written out letter by letter in the source, and a wait estimate that is refit from real washes instead of guessed. I wrote the hard parts up in the open, so you can read the decisions rather than just see the result: **[the engineering notebook](https://github.com/TristanUlrich/sixfingers-sources)**.
+### SIXFINGERS, a personal project
 
-**Applied AI inside a real e-commerce operation.** In the field I build the tools that would otherwise be either busywork or budget: an assistant that answers customers in their own language, localization that carries a catalogue across markets, integrations that keep product data in sync, and content generation that holds a brief instead of drifting off it. The model is never the interesting part. The judgment is: deciding where a model genuinely earns its place and where plain, predictable code is the honest choice, then making the two meet without the seams showing.
+**[sixfingers.art](https://sixfingers.art)** is the one you can open right now, and the one I am proudest of. It is a free image generator dressed as an old laundromat: you write a prompt, choose one of seven washing machines, and six pictures come back from a network of volunteers who lend their graphics cards for free.
 
-Everything I am proud of is **pinned below**, personal and professional, each written up so a stranger can follow what the problem was and what I decided, not just that the thing exists. More is on the way.
+I made it out of nostalgia for the first years of AI image generation, when the pictures were strange, the hands had six fingers, and you never knew what would come out. The costume is a joke. What is under it is not:
 
-## What I'm good at
+- a single-page site with no framework and no build step,
+- a photographic room drawn as one WebGL texture, after a GPU memory bug on phones forced a rethink,
+- a pixel typeface written out letter by letter in the source,
+- a wait estimate refit from recorded washes instead of guessed, with a countdown that is never allowed to go up,
+- no ads, no tracking, every downloaded picture labelled as AI-made.
 
-- **Product, end to end.** Carrying something from a rough idea to a shipped, polished thing, and owning every unglamorous decision in between. I would rather finish one product than prototype five.
-- **Applied AI with a cold head.** Reaching for today's models where they clearly earn their place, and refusing them where deterministic code is simply more honest. No magic I cannot measure.
-- **E-commerce and growth.** Storefronts, catalogues, localization, and the operations and numbers behind them. I have run the boring parts, which is exactly why I can build for them.
-- **The web, on my own.** Dependency-light front-ends, data on Postgres, shipped and hosted, with no team to hide behind.
+I wrote the hard parts up in the open, so you can read the decisions and not just look at the result. The **[engineering notebook](https://github.com/TristanUlrich/sixfingers-sources)** has six write-ups, each one a real problem I ran into and how I got out of it.
+
+### Applied AI in a real e-commerce business, professional work
+
+This is where I learned that the model is never the hard part. Inside a working online business, I build the tools that would otherwise cost someone their whole week or a real budget:
+
+- a customer assistant that answers in the customer's own language,
+- localization that carries a full product catalogue across markets,
+- integrations that keep product data consistent from one system to the next,
+- content generation that stays on the brief instead of drifting away from it.
+
+The craft is in the judgment: knowing where a model earns its place, where plain predictable code is the more honest choice, and making the two meet so cleanly that the people using the tool never notice the seam. These tools are being written up for publication, with the company's agreement.
+
+Everything else, personal and professional, is **pinned below**. Each repository explains what the problem was and what I chose, not only that the thing exists. More is coming, and this page is built so it does not need rewriting each time.
+
+## What I am good at
+
+- **Taking a product from idea to launch.** Not the prototype, the finished thing, including every small unglamorous decision in between. I would rather finish one product than start five.
+- **Using AI where it actually helps.** Current models where they clearly earn their place, deterministic code where it is simply more reliable. I do not claim anything I cannot measure.
+- **E-commerce and growth.** Storefronts, catalogues, translation and localization, and the numbers behind them. I have done the boring operational parts, which is exactly why I can build tools for them.
+- **The whole web stack, alone.** Light front-ends, data on Postgres, deployed and hosted, without a team to lean on.
 
 ## How I work
 
-- **Finished beats nearly finished.** I hand over work that is tested and running in front of real people, not a demo that behaves once on my machine.
-- **No number I cannot source.** If a figure is on the screen, something measured it and I can tell you what and when. SIXFINGERS shows a blank before it shows a guess.
-- **Rules before features.** I write down what a product will refuse to do before I grow it, so it stays one coherent thing instead of a pile of additions.
-- **The failure I fear is the quiet one.** A bug that still looks fine on the surface is the expensive one, so I build the checks that catch it before anyone else does.
+- **Finished beats nearly finished.** What I hand over is tested and running in front of real people, not a demo that worked once on my laptop.
+- **No number I cannot source.** If a figure appears on screen, something measured it, and I can tell you what and when. SIXFINGERS shows a blank rather than a guess.
+- **Rules before features.** I write down what a product will refuse to do before I grow it, so it stays one coherent thing rather than a pile of additions.
+- **The bug I worry about is the quiet one.** A failure that still looks fine on the surface is the expensive kind, so I build the checks that catch it before a user does.
 
-## Currently
+## Right now
 
-Finishing and documenting the next wave: more applied-AI and e-commerce tools built in the field, and products of my own that are not ready to show yet. Projects land here as they become real, so the list below is always the current one and never the roadmap.
+Writing up the professional tools so they can be published, and finishing products of my own that are not ready to show yet. Projects appear here once they are real, so what is pinned below is always current.
 
-## Reach me
+## Get in touch
 
-The short version is this page. The longer one, and the easiest way to start a conversation, is **[LinkedIn](https://linkedin.com/in/tristan-ulrich)**.
+I am open to opportunities in product, business development, e-commerce and applied AI. The quickest way to reach me is **[LinkedIn](https://linkedin.com/in/tristan-ulrich)**.
