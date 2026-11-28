@@ -24,7 +24,7 @@ I made it out of nostalgia for the first years of AI image generation, when the 
 - a wait estimate refit from recorded washes instead of guessed, with a countdown that is never allowed to go up,
 - no ads, no tracking, every downloaded picture labelled as AI-made.
 
-I wrote the hard parts up in the open, so you can read the decisions and not just look at the result. The **[engineering notebook](https://github.com/TristanUlrich/sixfingers-sources)** has six write-ups, each one a real problem I ran into and how I got out of it.
+I wrote the hard parts up in the open, so you can read the decisions and not just look at the result. The **[engineering notebook](https://github.com/TristanUlrich/sixfingers)** has six write-ups, each one a real problem I ran into and how I got out of it.
 
 ### Applied AI in a real e-commerce business, professional work
 
