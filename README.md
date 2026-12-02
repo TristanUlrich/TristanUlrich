@@ -21,7 +21,7 @@ I made it out of nostalgia for the first years of AI image generation, when the 
 - a single-page site with no framework and no build step,
 - a photographic room drawn as one WebGL texture, after a GPU memory bug on phones forced a rethink,
 - a pixel typeface written out letter by letter in the source,
-- a wait estimate refit from recorded washes instead of guessed, with a countdown that is never allowed to go up,
+- a wait estimate refit from recorded washes instead of guessed, with a countdown that never climbs without saying so,
 - no ads, no tracking, every downloaded picture labelled as AI-made.
 
 I wrote it up in the open, so you can read the decisions and not just look at the result. The **[twelve articles](https://github.com/TristanUlrich/sixfingers/tree/main/articles)** go from the product calls (what I cut, and why) to the engineering, and include the one I am proudest of: an AI layer that rewrote prompts, which I built, tested blind on 591 pictures and switched off, because the plain prompt won.
